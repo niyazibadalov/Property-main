@@ -1,0 +1,549 @@
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+            <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+            <link rel="stylesheet" href="/src/input.css">
+            <link rel="stylesheet" href="/src/output.css">
+            <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+           <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+
+        <title>Site</title>
+        <style>
+        * { box-sizing: border-box} 
+        </style>
+    </head>
+    <body>
+<div class="mobil md:hidden w-full  overflow-hidden">
+        <!-- Header -->
+        <div class="header relative">
+            <nav class="absolute top-4 left-4 right-4 text-white flex justify-between items-center bg-[#005555] px-6 py-2 mx-8 h-16 rounded-md text-2xl">
+            <h1 class="">Property</h1>
+            <i class="fa-solid fa-bars text-2xl"></i>
+        </nav>
+        <div class="absolute top-1/2  left-0 right-0">
+            <h1 class="text-white text-2xl font-bold text-center mb-4">Easiest way to find your dream home</h1>
+            <div class="flex justify-center gap-2"> 
+                <div class="h-14 bg-white rounded-4xl text-[#666] w-90  flex items-center justify-center text-xl">Your ZIP code or City. e.g. New York</div>
+                <div  class="h-14 bg-[#005555] rounded-4xl text-white w-20  flex items-center justify-center">Search</div>
+            </div>
+        </div>
+        <img src="img/hero1.jpg" class="w-full h-screen object-cover object-center">
+        </div>
+         <!-- Cards -->
+        <div class=" bg-white mt-14">
+            <h1 class="text-[#00204a] text-4xl font-bold p-4">Popular Properties</h1>
+            <div class="w-40 bg-[#005555] h-14 rounded-4xl text-white flex justify-center items-center mx-4 mb-8">View all properties</div>
+            <div class="cards">
+                <img src="/img/img1.jpg" alt="" class="mx-auto h-70 w-[90%]">
+                <div class="info flex flex-col justify-center ml-6 mt-4 text-xl">
+                    <p class="text-xl font-bold text-[#005555]">$1,291,000</p>
+                    <hr class="w-25 h-4 " />
+                    <p class="text-[#8e8e8e] mb-3">5232 California Fake, Ave. 21BC</p>
+                    <p class="mb-3 text-xl font-bold">California, USA</p>
+                    <div class="bed text-[#8e8e8e] mb-3">
+                        <i class="fa-solid fa-bed"></i>2 beds
+                        <i class="fa-solid fa-bath"></i>2 baths
+                    </div>
+                <button class="mb-10 w-40 h-12 bg-[#005555] text-white text-[15px] rounded-4xl flex justify-center items-center p-5">See Details</button>
+                </div>
+                <img src="/img/img2.jpg" alt="" class="mx-auto h-70 w-[90%]">
+                <div class="info flex flex-col justify-center ml-6 mt-4 text-xl">
+                    <p class="text-xl font-bold text-[#005555]">$1,291,000</p>
+                    <hr class="w-25 h-4 " />
+                    <p class="text-[#8e8e8e] mb-3">5232 California Fake, Ave. 21BC</p>
+                    <p class="mb-3 text-xl font-bold">California, USA</p>
+                    <div class="bed text-[#8e8e8e] mb-3">
+                        <i class="fa-solid fa-bed"></i>2 beds
+                        <i class="fa-solid fa-bath"></i>2 baths
+                    </div>
+                <button class=" mb-10 w-40 h-12 bg-[#005555] text-white text-[15px] rounded-4xl flex justify-center items-center p-5">See Details</button>
+                </div>
+            </div>
+
+        </div>
+        <!-- Cards2 -->
+         <div class="cards mt-10 flex flex-col mx-auto items-center ">
+            <div class="card1 flex mb-14 gap-10">
+                <div class=" card text-center max-w-100">
+                    <i class="fa-regular fa-house text-[#082055] mb-3 text-[60px]"></i>
+                    <p class="text-[#082055] mb-3 font-bold">Our Properties</p>
+                    <p class="max-w-50 mx-auto mb-3 text-[#797a7b]">Lorem ipsum dolor sit amet consectetur adipisicing elit. Officiis, impedit?</p>
+                    <p class="text-[#082055] mb-3">Learn More</p>
+                    <hr class=" w-20 mx-auto"/>
+                </div>
+                <div class=" card text-center max-w-100">
+                    <i class="fa-regular fa-building text-[#082055] mb-3 text-[60px]"></i>
+                    <p class="text-[#082055] mb-3 font-bold">Property for Sale</p>
+                    <p class="max-w-50 mx-auto mb-3 text-[#797a7b]">Lorem ipsum dolor sit amet consectetur adipisicing elit. Officiis, impedit?</p>
+                    <p class="text-[#082055] mb-3">Learn More</p>
+                    <hr class=" w-20 mx-auto"/>
+                </div>
+            </div>
+            <div class="card2 flex gap-10">
+                <div class=" card text-center max-w-100">
+                    <i class="fa-solid fa-people-roof text-[#082055] mb-3 text-[60px]"></i>
+                    <p class="text-[#082055] mb-3 font-bold">Real Estate Agent</p>
+                    <p class="max-w-50 mx-auto mb-3 text-[#797a7b]">Lorem ipsum dolor sit amet consectetur adipisicing elit. Officiis, impedit?</p>
+                    <p class="text-[#082055] mb-3">Learn More</p>
+                    <hr class=" w-20 mx-auto"/>
+                </div>
+                <div class=" card text-center max-w-100">
+                    <i class="fa-solid fa-house-user text-[#082055] mb-3 text-[60px]"></i>
+                    <p class="text-[#082055] mb-3 font-bold">House for Sale</p>
+                    <p class="max-w-50 mx-auto mb-3 text-[#797a7b]">Lorem ipsum dolor sit amet consectetur adipisicing elit. Officiis, impedit?</p>
+                    <p class="text-[#082055] mb-3">Learn More</p>
+                    <hr class=" w-20 mx-auto"/>
+                </div>
+            </div>
+         </div>
+         <!-- Customer -->
+          <div class="">
+            <h1 class="text-[#00204a] text-4xl font-bold p-4 mt-15">Customer Says</h1>
+            <img src="/img/person.jpg" class="rounded-[50%] w-30 ml-4 mt-6" alt="">
+            <i class="fa-solid fa-star text-yellow-300 ml-4 mt-4"></i>
+            <i class="fa-solid fa-star text-yellow-300  mt-4"></i>
+            <i class="fa-solid fa-star text-yellow-300  mt-4"></i>
+            <i class="fa-solid fa-star text-yellow-300  mt-4"></i>
+            <i class="fa-solid fa-star text-yellow-300  mt-4"></i>
+            <h1 class="mt-4 ml-4 text-[#00204a] text-xl font-bold">Mike Houston</h1>
+            <p class="ml-4 mt-4 max-w-100">Lorem ipsum dolor sit amet consectetur adipisicing elit. Natus, expedita. Dolorem quis quaerat consequuntur ea tempora quos odit, sint architecto earum accusamus corrupti culpa in magnam iste nulla a amet.</p>
+            <p class="text-[#949494] ml-4 mt-6">Designer,Co-founder</p>
+          </div>
+          <!-- Photo -->
+           <div class="single-photo mt-40">
+                <h1 class="text-[#00204a] text-center text-4xl max-w-130 mx-auto mb-10">Let's find home that's perfect for you</h1>
+                <p class="text-[#7f7f7f] text-center mx-auto max-w-150 mb-10">Lorem ipsum dolor sit amet consectetur adipisicing elit. Autem ad atque qui eius? Nostrum asperiores inventore suscipit. Ea!</p>
+                <img src="/img/hero.jpg" class="mx-auto w-[90%] mb-20">
+                <div class="crds mb-20">
+                    <div class="card flex justify-center items-center gap-13 ">
+                    <i class="fa-solid fa-house"></i>
+                    <div>
+                        <p class="text-xl text-[#00204a] font-bold ">2M Properties</p>
+                        <p class="max-w-100 text-[#7f7f7f]">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Nihil, tempora!</p>
+                    </div>
+                </div>
+                <div class="card flex justify-center items-center gap-13 mt-10">
+                    <i class="fa-solid fa-person"></i>
+                    <div>
+                        <p class="text-xl text-[#00204a] font-bold ">Top Rated Agents</p>
+                        <p class="max-w-100 text-[#7f7f7f]">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Nihil, tempora!</p>
+                    </div>
+                </div>
+                <div class="card flex justify-center items-center gap-13 mt-10 mb-20">
+                    <i class="fa-solid fa-shield-halved"></i>
+                    <div>
+                        <p class="text-xl text-[#00204a] font-bold ">Legit Properties</p>
+                        <p class="max-w-100 text-[#7f7f7f]">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Nihil, tempora!</p>
+                    </div>
+                </div>
+                </div>
+                <div class="rqm mb-20">
+                    <div class="crd1 flex justify-center gap-25 mb-10">
+                        <div>
+                            <p class="text-3xl text-[#00204a] font-bold mb-3">3,298</p>
+                            <p class="text-[#7f7f7f]"># of Buy Properties</p>
+                        </div>
+                        <div>
+                            <p class="text-4xl text-[#00204a] font-bold mb-3">2,872</p>
+                            <p class="text-[#7f7f7f]"># of Sell Properties</p>
+                        </div>
+                    </div>    
+                    <div class="crd2 flex justify-center gap-25 pr-9">
+                        <div>
+                            <p class="text-4xl text-[#00204a] font-bold mb-3">9,562</p>
+                            <p class="text-[#7f7f7f]"># of All Properties</p>
+                        </div>
+                        <div>
+                            <p class="text-4xl text-[#00204a] font-bold mb-3">7,456</p>
+                            <p class="text-[#7f7f7f]"># of Agents</p>
+                        </div>
+                    </div>
+                </div>
+           </div>
+           <!-- Our Agents -->
+            <div class="mb-20">
+                <h1 class="text-3xl text-center text-[#00204a] font-bold mb-10">Our Agents</h1>
+                <p class="text-center text-[#acaea5] max-w-180 mx-auto mb-15">Lorem ipsum dolor sit amet consectetur adipisicing elit. Iure consequatur eveniet pariatur laboriosam ex magni explicabo vel tempora aliquam voluptatem.</p>
+                <div class="agts">
+                    <div class="agt text-center">
+                        <img src="/img/person1.jpg" alt="" class="rounded-[50%] w-30 text-center mx-auto">
+                        <h1 class="mt-5 font-bold">James Doe</h1>
+                        <p class="text-[#acaea5] mb-10">Real Estate Agent</p>
+                        <p class="text-[#acaea5] max-w-120 mx-auto mb-10">Lorem ipsum dolor sit amet consectetur adipisicing elit. Ex ducimus fugit ipsum quas soluta libero repellat, aliquam fuga blanditiis odio?</p>
+                        <div class="logos gap-5 flex justify-center items-center mb-10">
+                            <button class="bg-[#00204a] rounded-[50%] text-white w-8 h-8 text-[13px]"><i class="fa-brands fa-twitter "></i></button>
+                            <button class="bg-[#00204a] rounded-[50%] text-white w-8 h-8 text-[13px]"><i class="fa-brands fa-facebook-f"></i></button>
+                            <button class="bg-[#00204a] rounded-[50%] text-white w-8 h-8 text-[13px]"><i class="fa-brands fa-linkedin-in"></i></i></button>
+                            <button class="bg-[#00204a] rounded-[50%] text-white w-8 h-8 text-[13px]"><i class="fa-brands fa-instagram"></i></i></button>
+                        </div>
+                    </div>
+                     <div class="agt text-center">
+                        <img src="/img/person2.jpg" alt="" class="rounded-[50%] w-30 text-center mx-auto">
+                        <h1 class="mt-5 font-bold">Dave Smith</h1>
+                        <p class="text-[#acaea5] mb-10">Real Estate Agent</p>
+                        <p class="text-[#acaea5] max-w-120 mx-auto mb-10">Lorem ipsum dolor sit amet consectetur adipisicing elit. Ex ducimus fugit ipsum quas soluta libero repellat, aliquam fuga blanditiis odio?</p>
+                        <div class="logos gap-5 flex justify-center items-center mb-10">
+                            <button class="bg-[#00204a] rounded-[50%] text-white w-8 h-8 text-[13px]"><i class="fa-brands fa-twitter "></i></button>
+                            <button class="bg-[#00204a] rounded-[50%] text-white w-8 h-8 text-[13px]"><i class="fa-brands fa-facebook-f"></i></button>
+                            <button class="bg-[#00204a] rounded-[50%] text-white w-8 h-8 text-[13px]"><i class="fa-brands fa-linkedin-in"></i></i></button>
+                            <button class="bg-[#00204a] rounded-[50%] text-white w-8 h-8 text-[13px]"><i class="fa-brands fa-instagram"></i></i></button>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+            <!-- Contact -->
+            <div class="cont-container">
+                <div class="contact ml-5">
+                    <h1 class="text-[#00204a] font-bold mb-5">Contact</h1>
+                    <p class="text-[#888898] mb-5 ">43 Raymouth Rd. Baltemoer, London 3910</p>
+                    <p class="text-[#888898] mb-5 underline">+1(123)-456-7890</p>
+                    <p class="text-[#888898] mb-5 underline">+1(123)-456-7890</p>
+                    <p class="text-[#888898] mb-8 underline">info@mydomain.com</p>
+                </div>
+                <h1 class="text-[#00204a] font-bold mb-5 ml-5">Sources</h1>
+                <div class="sources ml-5 underline flex gap-10">
+                    <div class="text-[#888898] mb-5">
+                        <p class="mb-2">About us</p>
+                        <p class="mb-2">Services</p>
+                        <p class="mb-2">Vision</p>
+                        <p class="mb-2">Mission</p>
+                        <p class="mb-2">Terms</p>
+                        <p class="mb-2">Privacy</p>
+                    </div>
+                    <div class="text-[#888898] mb-5">
+                        <p class="mb-2">Partners</p>
+                        <p class="mb-2">Business</p>
+                        <p class="mb-2">Careers</p>
+                        <p class="mb-2">Blog</p>
+                        <p class="mb-2">FAQ</p>
+                        <p class="mb-2">Creative</p>
+                    </div>
+                </div>    
+                <div class="links ml-5">
+                <h1 class="text-[#00204a] font-bold mb-5">Links</h1>
+                    <p class="text-[#888898] mb-5 underline">Our vision</p>
+                    <p class="text-[#888898] mb-5 underline">About Us</p>
+                    <p class="text-[#888898] mb-5 underline">Contact Us</p>
+                <div class="logos mb-20">
+                    <button class="bg-[#ccc] rounded-2xl w-10 h-10"><i class="fa-brands fa-instagram"></i></button>
+                    <button class="bg-[#ccc] rounded-2xl w-10 h-10"><i class="fa-brands fa-twitter"></i></button>
+                    <button class="bg-[#ccc] rounded-2xl w-10 h-10"><i class="fa-brands fa-facebook-f"></i></button>
+                    <button class="bg-[#ccc] rounded-2xl w-10 h-10"><i class="fa-brands fa-linkedin-in"></i></button>
+                    <button class="bg-[#ccc] rounded-2xl w-10 h-10"><i class="fa-brands fa-pinterest"></i></button>
+                    <button class="bg-[#ccc] rounded-2xl w-10 h-10"><i class="fa-solid fa-basketball"></i></button>
+                </div>
+                </div>
+                <div class="son text-center">
+                    <p class="text-[#888898] mb-5 max-w-120 mx-auto">Copyright © 2026 . All Rights Reserved. — Designed with love by Untree.co</p>
+                    <p class="text-[#888898] mb-10">Distributed by themewagon</p>
+                </div>
+            </div>
+
+
+</div>
+
+<div class="desktop hidden md:flex lg:flex flex-col" >
+            <div class="header relative w-full h-screen">
+                 <nav class="absolute top-4 left-4 right-4 text-white flex justify-between items-center bg-[#005555] px-6 py-2 h-16 rounded-md text-2xl mx-8">
+            <h1 class="">Property</h1>
+            <ul class="flex justify-center items-center text-[15px] gap-10 p-4">
+                <li>Home</li>
+                <li>Properties</li>
+                <li>Services</li>
+                <li>About</li>
+                <li>Contact Us</li>
+            </ul>
+        </nav>
+        <div class="absolute top-1/2  left-0 right-0">
+            <h1 class="text-white text-3xl font-bold text-center mb-4">Easiest way to find your dream home</h1>
+            <div class="flex justify-center gap-2"> 
+                <div class="h-14 bg-white rounded-4xl text-[#666] w-120  flex items-center justify-center text-xl ">Your ZIP code or City. e.g. New York</div>
+                <div  class="h-14 bg-[#005555] rounded-4xl text-white w-40  flex items-center justify-center ">Search</div>
+            </div>
+        </div>
+        <img src="img/hero1.jpg" class="w-full h-screen object-cover object-center">
+            </div>
+             <!-- Cards -->
+            <div class="cards">
+                 <div class=" bg-white mt-14 flex justify-around items-center">
+                <h1 class="text-[#00204a] text-4xl font-bold p-4">Popular Properties</h1>
+                <div class="w-40 bg-[#005555] h-14 rounded-4xl text-white flex justify-center items-center mx-4 mb-8">View all properties</div>
+                </div>
+                <div class="cards flex justify-center gap-30 items-center mt-10">
+                    <div class="card flex flex-col">
+                        <img src="/img/hero.jpg" alt="" class="mx-auto h-70 w-80">
+                        <div class="info flex flex-col justify-center ml-6 mt-4 text-xl">
+                        <p class="text-xl font-bold text-[#005555]">$1,291,000</p>
+                        <hr class="w-25 h-4 " />
+                        <p class="text-[#8e8e8e] mb-3">5232 California Fake, Ave. 21BC</p>
+                        <p class="mb-3 text-xl font-bold">California, USA</p>
+                        <div class="bed text-[#8e8e8e] mb-3">
+                            <i class="fa-solid fa-bed"></i>2 beds
+                            <i class="fa-solid fa-bath"></i>2 baths
+                        </div>
+                    <button class=" mb-10 w-40 h-12 bg-[#005555] text-white text-[15px] rounded-4xl flex justify-center items-center p-5">See Details</button>
+                    </div>
+                    </div>
+                    <div class="card flex flex-col ">
+                        <img src="/img/img1.jpg" alt="" class="mx-auto h-70 w-80">
+                        <div class="info flex flex-col justify-center ml-6 mt-4 text-xl">
+                        <p class="text-xl font-bold text-[#005555]">$1,291,000</p>
+                        <hr class="w-25 h-4 " />
+                        <p class="text-[#8e8e8e] mb-3">5232 California Fake, Ave. 21BC</p>
+                        <p class="mb-3 text-xl font-bold">California, USA</p>
+                        <div class="bed text-[#8e8e8e] mb-3">
+                            <i class="fa-solid fa-bed"></i>2 beds
+                            <i class="fa-solid fa-bath"></i>2 baths
+                        </div>
+                    <button class=" mb-10 w-40 h-12 bg-[#005555] text-white text-[15px] rounded-4xl flex justify-center items-center p-5">See Details</button>
+                    </div>
+                    </div>
+                    <div class="card flex flex-col">
+                        <img src="/img/img2.jpg" alt="" class="mx-auto h-70 w-80">
+                        <div class="info flex flex-col justify-center ml-6 mt-4 text-xl">
+                        <p class="text-xl font-bold text-[#005555]">$1,291,000</p>
+                        <hr class="w-25 h-4 " />
+                        <p class="text-[#8e8e8e] mb-3">5232 California Fake, Ave. 21BC</p>
+                        <p class="mb-3 text-xl font-bold">California, USA</p>
+                        <div class="bed text-[#8e8e8e] mb-3">
+                            <i class="fa-solid fa-bed"></i>2 beds
+                            <i class="fa-solid fa-bath"></i>2 baths
+                        </div>
+                    <button class=" mb-10 w-40 h-12 bg-[#005555] text-white text-[15px] rounded-4xl flex justify-center items-center p-5">See Details</button>
+                    </div>
+                    </div>
+                     
+            </div>
+
+            </div>
+            <!-- Cards2 -->
+            <div class="cards  flex flex-col mx-auto items-center mt-30">
+                <div class="card1 flex mb-14 gap-40">
+                    <div class=" card text-center max-w-100">
+                        <i class="fa-regular fa-house text-[#082055] mb-3 text-[60px]"></i>
+                        <p class="text-[#082055] mb-3 font-bold">Our Properties</p>
+                        <p class="max-w-50 mx-auto mb-3 text-[#797a7b]">Lorem ipsum dolor sit amet consectetur adipisicing elit. Officiis, impedit?</p>
+                        <p class="text-[#082055] mb-3">Learn More</p>
+                        <hr class=" w-20 mx-auto"/>
+                    </div>
+                    <div class=" card text-center max-w-100">
+                        <i class="fa-regular fa-building text-[#082055] mb-3 text-[60px]"></i>
+                        <p class="text-[#082055] mb-3 font-bold">Property for Sale</p>
+                        <p class="max-w-50 mx-auto mb-3 text-[#797a7b]">Lorem ipsum dolor sit amet consectetur adipisicing elit. Officiis, impedit?</p>
+                        <p class="text-[#082055] mb-3">Learn More</p>
+                        <hr class=" w-20 mx-auto"/>
+                    </div>
+                    <div class=" card text-center max-w-100">
+                        <i class="fa-solid fa-people-roof text-[#082055] mb-3 text-[60px]"></i>
+                        <p class="text-[#082055] mb-3 font-bold">Real Estate Agent</p>
+                        <p class="max-w-50 mx-auto mb-3 text-[#797a7b]">Lorem ipsum dolor sit amet consectetur adipisicing elit. Officiis, impedit?</p>
+                        <p class="text-[#082055] mb-3">Learn More</p>
+                        <hr class=" w-20 mx-auto"/>
+                    </div>
+                    <div class=" card text-center max-w-100">
+                        <i class="fa-solid fa-house-user text-[#082055] mb-3 text-[60px]"></i>
+                        <p class="text-[#082055] mb-3 font-bold">House for Sale</p>
+                        <p class="max-w-50 mx-auto mb-3 text-[#797a7b]">Lorem ipsum dolor sit amet consectetur adipisicing elit. Officiis, impedit?</p>
+                        <p class="text-[#082055] mb-3">Learn More</p>
+                        <hr class=" w-20 mx-auto"/>
+                    </div>
+                </div>
+            </div>
+            <!-- Customer -->
+            <div class="flex justify-around items-center">
+                <h1 class="text-[#00204a] text-4xl font-bold p-4 mt-15">Customer Says</h1>
+                <div class="btns flex">
+                    <button class="p-4 mt-15 bg-[#e5e8ed] text-[#00204a] mr-5 rounded-3xl w-35 h-10 flex justify-center items-center">Prev</button>
+                    <button class="p-4 mt-15 bg-[#e5e8ed] text-[#00204a] rounded-3xl w-35 h-10 flex justify-center items-center">Next</button> 
+                </div>     
+            </div>
+            <div class=" customers flex  mt-10 justify-around">
+            <div class="card">
+                <img src="/img/person.jpg" class="rounded-[50%] w-30 ml-4 mt-6" alt="">
+                <i class="fa-solid fa-star text-yellow-300 ml-4 mt-4"></i>
+                <i class="fa-solid fa-star text-yellow-300  mt-4"></i>
+                <i class="fa-solid fa-star text-yellow-300  mt-4"></i>
+                <i class="fa-solid fa-star text-yellow-300  mt-4"></i>
+                <i class="fa-solid fa-star text-yellow-300  mt-4"></i>
+                <h1 class="mt-4 ml-4 text-[#00204a] text-xl font-bold">Mike Houston</h1>
+                <p class="ml-4 mt-4 max-w-100">Lorem ipsum dolor sit amet consectetur adipisicing elit. Natus, expedita. Dolorem quis quaerat consequuntur ea tempora quos odit, sint architecto earum accusamus corrupti culpa in magnam iste nulla a amet.</p>
+                <p class="text-[#949494] ml-4 mt-6">Designer,Co-founder</p>
+            </div>
+            <div class="card">
+                <img src="/img/person1.jpg" class="rounded-[50%] w-30 ml-4 mt-6" alt="">
+                <i class="fa-solid fa-star text-yellow-300 ml-4 mt-4"></i>
+                <i class="fa-solid fa-star text-yellow-300  mt-4"></i>
+                <i class="fa-solid fa-star text-yellow-300  mt-4"></i>
+                <i class="fa-solid fa-star text-yellow-300  mt-4"></i>
+                <i class="fa-solid fa-star text-yellow-300  mt-4"></i>
+                <h1 class="mt-4 ml-4 text-[#00204a] text-xl font-bold">James Smith</h1>
+                <p class="ml-4 mt-4 max-w-100">Lorem ipsum dolor sit amet consectetur adipisicing elit. Natus, expedita. Dolorem quis quaerat consequuntur ea tempora quos odit, sint architecto earum accusamus corrupti culpa in magnam iste nulla a amet.</p>
+                <p class="text-[#949494] ml-4 mt-6">Designer,Co-founder</p>
+            </div>
+            <div class="card">
+                <img src="/img/person2.jpg" class="rounded-[50%] w-30 ml-4 mt-6" alt="">
+                <i class="fa-solid fa-star text-yellow-300 ml-4 mt-4"></i>
+                <i class="fa-solid fa-star text-yellow-300  mt-4"></i>
+                <i class="fa-solid fa-star text-yellow-300  mt-4"></i>
+                <i class="fa-solid fa-star text-yellow-300  mt-4"></i>
+                <i class="fa-solid fa-star text-yellow-300  mt-4"></i>
+                <h1 class="mt-4 ml-4 text-[#00204a] text-xl font-bold">Dave Smith</h1>
+                <p class="ml-4 mt-4 max-w-100">Lorem ipsum dolor sit amet consectetur adipisicing elit. Natus, expedita. Dolorem quis quaerat consequuntur ea tempora quos odit, sint architecto earum accusamus corrupti culpa in magnam iste nulla a amet.</p>
+                <p class="text-[#949494] ml-4 mt-6">Designer,Co-founder</p>
+            </div>
+            </div>
+            <!-- Photo -->
+             <div class="single-ph">
+                <h1 class="text-[#00204a] text-center text-4xl  mx-auto mt-20 mb-10 max-w-130">Let's find home that's perfect for you</h1>
+                <p class="text-[#7f7f7f] text-center mx-auto max-w-140 mb-10">Lorem ipsum dolor sit amet consectetur adipisicing elit. Autem ad atque qui eius? Nostrum asperiores inventore suscipit. Ea!</p>
+                <div class="flex justify-center mx-auto">
+                    <div class="crds mb-20 pl-20">
+                        <div class="card flex justify-center items-center gap-13 ">
+                        <i class="fa-solid fa-house hvr"></i>
+                        <div>
+                            <p class="text-xl text-[#00204a]  ">2M Properties</p>
+                            <p class="max-w-100 text-[#7f7f7f]">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Nihil, tempora!</p>
+                        </div>
+                        </div>
+                        <div class="card flex justify-center items-center gap-13 mt-10">
+                            <i class="fa-solid fa-person hvr"></i>
+                            <div>
+                                <p class="text-xl text-[#00204a]  ">Top Rated Agents</p>
+                                <p class="max-w-100 text-[#7f7f7f]">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Nihil, tempora!</p>
+                            </div>
+                        </div>
+                        <div class="card flex justify-center items-center gap-13 mt-10 mb-20">
+                            <i class="fa-solid fa-shield-halved hvr"></i>
+                            <div>
+                                <p class="text-xl text-[#00204a]  ">Legit Properties</p>
+                                <p class="max-w-100 text-[#7f7f7f]">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Nihil, tempora!</p>
+                            </div>
+                        </div>
+                    </div>
+                    <img src="/img/hero.jpg" class="mx-auto mb-20 w-170 h-130 object-cover object-center">
+                </div>
+                <div class="rqm mb-20">
+                    <div class=" flex justify-center gap-40 mb-10">
+                        <div>
+                            <p class="text-3xl text-[#00204a] font-bold mb-3">3,298</p>
+                            <p class="text-[#7f7f7f]"># of Buy Properties</p>
+                        </div>
+                        <div>
+                            <p class="text-4xl text-[#00204a] font-bold mb-3">2,872</p>
+                            <p class="text-[#7f7f7f]"># of Sell Properties</p>
+                        </div>
+                        <div>
+                            <p class="text-4xl text-[#00204a] font-bold mb-3">9,562</p>
+                            <p class="text-[#7f7f7f]"># of All Properties</p>
+                        </div>
+                        <div>
+                            <p class="text-4xl text-[#00204a] font-bold mb-3">7,456</p>
+                            <p class="text-[#7f7f7f]"># of Agents</p>
+                        </div>
+                    </div>    
+                  
+                </div>
+             </div>
+                       <!-- Our Agents -->
+            <div>
+                <h1 class="text-3xl text-center text-[#00204a] font-bold mb-10">Our Agents</h1>
+                <p class="text-center text-[#acaea5] max-w-180 mx-auto mb-15">Lorem ipsum dolor sit amet consectetur adipisicing elit. Iure consequatur eveniet pariatur laboriosam ex magni explicabo vel tempora aliquam voluptatem.</p>
+                <div class="agts flex justify-center items-center gap-25 ">
+                    <div class="agt text-center">
+                        <img src="/img/person1.jpg" alt="" class="rounded-[50%] w-30 text-center mx-auto">
+                        <h1 class="mt-5 font-bold">James Doe</h1>
+                        <p class="text-[#acaea5] mb-10">Real Estate Agent</p>
+                        <p class="text-[#acaea5] max-w-80 mx-auto mb-10">Lorem ipsum dolor sit amet consectetur adipisicing elit. Ex ducimus fugit ipsum quas soluta libero repellat, aliquam fuga blanditiis odio?</p>
+                        <div class="logos gap-5 flex justify-center items-center mb-10">
+                            <button class="bg-[#00204a] rounded-[50%] text-white w-8 h-8 text-[13px]"><i class="fa-brands fa-twitter "></i></button>
+                            <button class="bg-[#00204a] rounded-[50%] text-white w-8 h-8 text-[13px]"><i class="fa-brands fa-facebook-f"></i></button>
+                            <button class="bg-[#00204a] rounded-[50%] text-white w-8 h-8 text-[13px]"><i class="fa-brands fa-linkedin-in"></i></i></button>
+                            <button class="bg-[#00204a] rounded-[50%] text-white w-8 h-8 text-[13px]"><i class="fa-brands fa-instagram"></i></i></button>
+                        </div>
+                    </div>
+                     <div class="agt text-center">
+                        <img src="/img/person2.jpg" alt="" class="rounded-[50%] w-30 text-center mx-auto">
+                        <h1 class="mt-5 font-bold">Dave Smith</h1>
+                        <p class="text-[#acaea5] mb-10">Real Estate Agent</p>
+                        <p class="text-[#acaea5] max-w-80 mx-auto mb-10">Lorem ipsum dolor sit amet consectetur adipisicing elit. Ex ducimus fugit ipsum quas soluta libero repellat, aliquam fuga blanditiis odio?</p>
+                        <div class="logos gap-5 flex justify-center items-center mb-10">
+                            <button class="bg-[#00204a] rounded-[50%] text-white w-8 h-8 text-[13px]"><i class="fa-brands fa-twitter "></i></button>
+                            <button class="bg-[#00204a] rounded-[50%] text-white w-8 h-8 text-[13px]"><i class="fa-brands fa-facebook-f"></i></button>
+                            <button class="bg-[#00204a] rounded-[50%] text-white w-8 h-8 text-[13px]"><i class="fa-brands fa-linkedin-in"></i></i></button>
+                            <button class="bg-[#00204a] rounded-[50%] text-white w-8 h-8 text-[13px]"><i class="fa-brands fa-instagram"></i></i></button>
+                        </div>
+                    </div>
+                     <div class="agt text-center">
+                        <img src="/img/person.jpg" alt="" class="rounded-[50%] w-30 text-center mx-auto">
+                        <h1 class="mt-5 font-bold">Jean Smith</h1>
+                        <p class="text-[#acaea5] mb-10">Real Estate Agent</p>
+                        <p class="text-[#acaea5] max-w-80 mx-auto mb-10">Lorem ipsum dolor sit amet consectetur adipisicing elit. Ex ducimus fugit ipsum quas soluta libero repellat, aliquam fuga blanditiis odio?</p>
+                        <div class="logos gap-5 flex justify-center items-center mb-10">
+                            <button class="bg-[#00204a] rounded-[50%] text-white w-8 h-8 text-[13px]"><i class="fa-brands fa-twitter "></i></button>
+                            <button class="bg-[#00204a] rounded-[50%] text-white w-8 h-8 text-[13px]"><i class="fa-brands fa-facebook-f"></i></button>
+                            <button class="bg-[#00204a] rounded-[50%] text-white w-8 h-8 text-[13px]"><i class="fa-brands fa-linkedin-in"></i></i></button>
+                            <button class="bg-[#00204a] rounded-[50%] text-white w-8 h-8 text-[13px]"><i class="fa-brands fa-instagram"></i></i></button>
+                        </div>
+
+                </div>
+            </div>
+            </div>
+                        <!-- Contact -->
+            <div class="cont-container flex justify-center gap-24 mt-20">
+                <div class="contact ml-5">
+                    <h1 class="text-[#00204a] font-bold mb-5">Contact</h1>
+                    <p class="text-[#888898] mb-5 ">43 Raymouth Rd. Baltemoer, London 3910</p>
+                    <p class="text-[#888898] mb-5 underline">+1(123)-456-7890</p>
+                    <p class="text-[#888898] mb-5 underline">+1(123)-456-7890</p>
+                    <p class="text-[#888898] mb-8 underline">info@mydomain.com</p>
+                </div>
+                <div>
+                    <h1 class="text-[#00204a] font-bold mb-5 ml-5">Sources</h1>
+                <div class="sources ml-5 underline flex gap-10">
+                    <div class="text-[#888898] mb-5">
+                        <p class="mb-2">About us</p>
+                        <p class="mb-2">Services</p>
+                        <p class="mb-2">Vision</p>
+                        <p class="mb-2">Mission</p>
+                        <p class="mb-2">Terms</p>
+                        <p class="mb-2">Privacy</p>
+                    </div>
+                    <div class="text-[#888898] mb-5">
+                        <p class="mb-2">Partners</p>
+                        <p class="mb-2">Business</p>
+                        <p class="mb-2">Careers</p>
+                        <p class="mb-2">Blog</p>
+                        <p class="mb-2">FAQ</p>
+                        <p class="mb-2">Creative</p>
+                    </div>
+                </div>    
+                </div>
+                <div class="links ml-5">
+                <h1 class="text-[#00204a] font-bold mb-5">Links</h1>
+                    <p class="text-[#888898] mb-5 underline">Our vision</p>
+                    <p class="text-[#888898] mb-5 underline">About Us</p>
+                    <p class="text-[#888898] mb-5 underline">Contact Us</p>
+                <div class="logos mb-20">
+                    <button class="bg-[#ccc] rounded-2xl w-10 h-10"><i class="fa-brands fa-instagram"></i></button>
+                    <button class="bg-[#ccc] rounded-2xl w-10 h-10"><i class="fa-brands fa-twitter"></i></button>
+                    <button class="bg-[#ccc] rounded-2xl w-10 h-10"><i class="fa-brands fa-facebook-f"></i></button>
+                    <button class="bg-[#ccc] rounded-2xl w-10 h-10"><i class="fa-brands fa-linkedin-in"></i></button>
+                    <button class="bg-[#ccc] rounded-2xl w-10 h-10"><i class="fa-brands fa-pinterest"></i></button>
+                    <button class="bg-[#ccc] rounded-2xl w-10 h-10"><i class="fa-solid fa-basketball"></i></button>
+                </div>
+                </div>
+            
+            </div>
+             <div class="son text-center">
+                    <p class="text-[#888898] mb-5 max-w-120 mx-auto">Copyright © 2026 . All Rights Reserved. — Designed with love by Untree.co</p>
+                    <p class="text-[#888898] mb-10">Distributed by themewagon</p>
+                </div>
+
+            
+            
+</div>
+    </body>
+    </html>
